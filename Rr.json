@@ -5,7 +5,7 @@
   "WhatsNew": "• APP EXPIRE HO GAYA HAI\n• RENEW KARE",
   "Button1": "RENEW NEW",
   "Button1Url": "",
-  "2Button": false,
-  "ShowTimer": false,
+  "2Button": true,
+  "ShowTimer": true,
   "TargetTime": "2026-12-30 18:00:00"
 }
