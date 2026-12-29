@@ -2,9 +2,9 @@
   "Version": "1.0",
   "Title": "Update Available",
   "Subtitle": "New Version 2.0",
-  "WhatsNew": "• Added Magic Bullet\n• Fixed Crash",
-  "Button1": "UPDATE NOW",
-  "Button1Url": "https://example.com/download",
+  "WhatsNew": "• APP EXPIRE HO GAYA HAI\n• RENEW KARE",
+  "Button1": "RENEW NEW",
+  "Button1Url": "",
   "2Button": false,
   "ShowTimer": false,
   "TargetTime": "2026-12-30 18:00:00"
